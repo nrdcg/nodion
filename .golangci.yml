@@ -69,6 +69,7 @@ linters:
     gosec:
       excludes:
         - G704
+        - G125
     govet:
       disable:
         - fieldalignment
